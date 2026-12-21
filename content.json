@@ -1,18 +1,19 @@
 {
   "brand": "THDK车队",
   "brandEn": "THDK",
-  "heroKicker": "VRchat——大陆车队",
-  "heroSubtitle": "我们是VRchat游戏内第一支来自中国大陆的车队\n并在与外国人的比拼中表现出了惊人的成绩",
+  "heroKicker": "VRchat—大陆车队",
+  "heroTitle": "如果你有一个赛车梦，那我们就一起去实现",
+  "heroSubtitle": "我们是VRchat游戏内第一支来自中国大陆的车队\n唯一参赛平台：VRchat虚拟现实竞速车队",
   "heroBtn1": "加入我们",
   "heroBtn2": "了解更多",
   "heroImage": "assets/images/IMG_20261221_210659..png",
   "stats": [
     {
-      "num": "2026",
+      "num": "2025年12月4日",
       "label": "车队成立"
     },
     {
-      "num": "20+",
+      "num": "50+",
       "label": "车手数量"
     },
     {
@@ -21,16 +22,17 @@
     },
     {
       "num": "100+",
-      "label": "游玩CVS2地图超过"
+      "label": "CVS2训练地图超过"
     }
   ],
   "aboutTitle": "一支为爱发电的车队",
-  "aboutText": "THDK介绍：待定",
+  "aboutText": "一支善于在大环境中发现天赋车手的车队",
+  "aboutImage": "assets/images/Image_1797858759251_572..jpg",
   "aboutFeatures": [
-    "自建模拟器基地，统一训练设备",
-    "教练 + 数据分析师双线支持",
-    "青训梯队，每季度公开选拔",
-    "多平台参赛：ACC / iRacing / GT"
+    "众多教练提供技术支持与后期辅导",
+    "一对一专业教学",
+    "0基础小白包教包会",
+    "每年节假日都会举办活动"
   ],
   "carsSectionTitle": "三套战车，覆盖三大项目组",
   "carsSectionDesc": "统一的黑金涂装语言，不同的赛道性格。以下图片为占位素材，后续可替换为车队实际涂装渲染图。",
