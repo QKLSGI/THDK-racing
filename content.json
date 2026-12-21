@@ -2,31 +2,30 @@
   "brand": "THDK车队",
   "brandEn": "THDK",
   "heroKicker": "VRchat——大陆车队",
-  "heroSubtitle": "/\n",
-  "heroBtn1": "按钮1",
-  "heroBtn2": "按钮2",
-  "heroImage": "assets/images/hero.jpg",
+  "heroSubtitle": "我们是VRchat游戏内第一支来自中国大陆的车队\n并在与外国人的比拼中表现出了惊人的成绩",
+  "heroBtn1": "加入我们",
+  "heroBtn2": "了解更多",
+  "heroImage": "assets/images/IMG_20261221_210659..png",
   "stats": [
     {
       "num": "2026",
       "label": "车队成立"
     },
     {
-      "num": "待定",
-      "label": "现役车手"
+      "num": "20+",
+      "label": "车手数量"
     },
     {
-      "num": "待定",
-      "label": "待定"
+      "num": "10+",
+      "label": "世界第一成绩"
     },
     {
-      "num": "50,000+",
-      "label": "模拟里程 km"
+      "num": "100+",
+      "label": "游玩CVS2地图超过"
     }
   ],
-  "aboutTitle": "一支用数据和纪律说话的虚拟车队",
+  "aboutTitle": "一支为爱发电的车队",
   "aboutText": "THDK介绍：待定",
-  "aboutImage": "assets/images/gallery-team.jpg",
   "aboutFeatures": [
     "自建模拟器基地，统一训练设备",
     "教练 + 数据分析师双线支持",
