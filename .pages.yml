@@ -1,4 +1,6 @@
 # Pages CMS 配置：登录 pagescms.org 后选择本仓库，即可用图形界面编辑文字与图片
+# 格式依据 https://pagescms.org/docs/configuration/ ：单文件用 type:file + path，
+# 数组字段用 list: true（对象数组 = type:object + list:true）
 media:
   input: assets/images
   output: /assets/images
@@ -7,7 +9,7 @@ content:
   - name: site
     label: 车队网站内容
     type: file
-    file: content.json
+    path: content.json
     fields:
       - { name: brand, label: 品牌名（中文）, type: string }
       - { name: brandEn, label: 品牌名（英文）, type: string }
@@ -19,7 +21,8 @@ content:
       - { name: heroImage, label: 首屏大图（16:9）, type: image }
       - name: stats
         label: 首屏数据
-        type: repeatable
+        type: object
+        list: true
         fields:
           - { name: num, label: 数字, type: string }
           - { name: label, label: 说明, type: string }
@@ -28,35 +31,43 @@ content:
       - { name: aboutImage, label: 车队介绍配图（4:3）, type: image }
       - name: aboutFeatures
         label: 车队亮点
-        type: repeatable
-        fields:
-          - { name: text, label: 亮点描述, type: string }
+        type: string
+        list: true
       - { name: carsSectionTitle, label: 赛车板块标题, type: string }
       - { name: carsSectionDesc, label: 赛车板块说明, type: text }
       - name: cars
         label: 赛车卡片
-        type: repeatable
+        type: object
+        list: true
         fields:
           - { name: title, label: 车名, type: string }
           - { name: desc, label: 描述, type: text }
-          - { name: tags, label: 标签（用逗号分隔）, type: string }
+          - { name: tags, label: 标签, type: string, list: true }
           - { name: image, label: 涂装图片, type: image }
       - { name: driversSectionTitle, label: 车手板块标题, type: string }
       - { name: driversSectionDesc, label: 车手板块说明, type: text }
       - name: drivers
         label: 车手卡片
-        type: repeatable
+        type: object
+        list: true
         fields:
           - { name: num, label: 车号, type: string }
           - { name: name, label: 姓名, type: string }
           - { name: en, label: 英文ID, type: string }
           - { name: role, label: 定位, type: string }
-          - { name: statsText, label: 数据（格式：4.9 iRating 评级 · 32 生涯胜场 · 180 参赛场次）, type: string }
+          - name: stats
+            label: 数据
+            type: object
+            list: true
+            fields:
+              - { name: num, label: 数值, type: string }
+              - { name: label, label: 说明, type: string }
       - { name: resultsSectionTitle, label: 荣誉板块标题, type: string }
       - { name: resultsSectionDesc, label: 荣誉板块说明, type: text }
       - name: results
         label: 赛事成绩
-        type: repeatable
+        type: object
+        list: true
         fields:
           - { name: year, label: 年份, type: string }
           - { name: event, label: 赛事名称, type: string }
@@ -65,7 +76,8 @@ content:
       - { name: joinSectionDesc, label: 合作板块说明, type: text }
       - name: joinCards
         label: 合作卡片
-        type: repeatable
+        type: object
+        list: true
         fields:
           - { name: title, label: 标题, type: string }
           - { name: desc, label: 描述, type: text }
@@ -73,7 +85,8 @@ content:
       - { name: gallerySectionDesc, label: 图集板块说明, type: text }
       - name: gallery
         label: 车队图集
-        type: repeatable
+        type: object
+        list: true
         fields:
           - { name: src, label: 图片, type: image }
           - { name: caption, label: 图片说明, type: string }
