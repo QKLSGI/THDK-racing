@@ -3,7 +3,7 @@
 # 数组字段用 list: true（对象数组 = type:object + list:true）
 media:
   input: assets/images
-  output: /assets/images
+  output: assets/images
 
 content:
   - name: site

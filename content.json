@@ -5,7 +5,7 @@
   "heroSubtitle": "/\n",
   "heroBtn1": "按钮1",
   "heroBtn2": "按钮2",
-  "heroImage": "/assets/images/hero.jpg",
+  "heroImage": "assets/images/hero.jpg",
   "stats": [
     {
       "num": "2026",
@@ -26,7 +26,7 @@
   ],
   "aboutTitle": "一支用数据和纪律说话的虚拟车队",
   "aboutText": "THDK介绍：待定",
-  "aboutImage": "/assets/images/gallery-team.jpg",
+  "aboutImage": "assets/images/gallery-team.jpg",
   "aboutFeatures": [
     "自建模拟器基地，统一训练设备",
     "教练 + 数据分析师双线支持",
@@ -44,7 +44,7 @@
         "冲刺赛",
         "耐力接力"
       ],
-      "image": "/assets/images/vehicle-sedan.jpg"
+      "image": "assets/images/vehicle-sedan.jpg"
     },
     {
       "title": "方程式赛车",
@@ -54,7 +54,7 @@
         "单座",
         "排位赛"
       ],
-      "image": "/assets/images/vehicle-mpv.jpg"
+      "image": "assets/images/vehicle-mpv.jpg"
     },
     {
       "title": "耐力原型车",
@@ -64,7 +64,7 @@
         "原型车",
         "24H"
       ],
-      "image": "/assets/images/vehicle-suv.jpg"
+      "image": "assets/images/vehicle-suv.jpg"
     }
   ],
   "driversSectionTitle": "现役主力车手",
@@ -199,27 +199,27 @@
   "gallerySectionDesc": "图片列表在 content.json 中维护（可通过 Pages CMS 界面上传与排序），当前为占位素材。",
   "gallery": [
     {
-      "src": "/assets/images/gallery-team.jpg",
+      "src": "assets/images/gallery-team.jpg",
       "caption": "车队成员合影（占位）"
     },
     {
-      "src": "/assets/images/gallery-convoy.jpg",
+      "src": "assets/images/gallery-convoy.jpg",
       "caption": "车队出征（占位）"
     },
     {
-      "src": "/assets/images/vehicle-sedan.jpg",
+      "src": "assets/images/vehicle-sedan.jpg",
       "caption": "GT3 涂装（占位）"
     },
     {
-      "src": "/assets/images/vehicle-mpv.jpg",
+      "src": "assets/images/vehicle-mpv.jpg",
       "caption": "方程式涂装（占位）"
     },
     {
-      "src": "/assets/images/vehicle-suv.jpg",
+      "src": "assets/images/vehicle-suv.jpg",
       "caption": "耐力原型车（占位）"
     },
     {
-      "src": "/assets/images/hero.jpg",
+      "src": "assets/images/hero.jpg",
       "caption": "夜赛氛围（占位）"
     }
   ],
