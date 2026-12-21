@@ -1,0 +1,130 @@
+{
+  "brand": "极驰电竞",
+  "brandEn": "VELOCITY ESPORTS",
+  "heroKicker": "虚拟赛车 · 竞速电竞",
+  "heroTitle": "在虚拟赛道上，跑出真实的速度",
+  "heroSubtitle": "极驰电竞是一支专注模拟赛车的虚拟车队，征战 ACC、iRacing 与 Gran Turismo 等赛事平台。专业模拟器基地、系统化数据分析、稳定的团队配合，让每一次发车都有备而来。",
+  "heroBtn1": "申请试训",
+  "heroBtn2": "观看车队图集",
+  "heroImage": "assets/images/hero.jpg",
+  "stats": [
+    { "num": "2021", "label": "车队成立" },
+    { "num": "12", "label": "现役车手" },
+    { "num": "27", "label": "赛事冠军" },
+    { "num": "50,000+", "label": "模拟里程 km" }
+  ],
+  "aboutTitle": "一支用数据和纪律说话的虚拟车队",
+  "aboutText": "极驰电竞成立于 2021 年，由一群长期活跃在模拟赛车社区的车手与工程师组成。我们以科学训练代替盲目刷圈：遥测复盘、轮胎与燃油策略、团队接力配合，都是日常训练的一部分。目前车队下设 GT3、方程式与耐力三个项目组，并建立了完整的青训晋升通道。",
+  "aboutImage": "assets/images/gallery-team.jpg",
+  "aboutFeatures": [
+    "自建模拟器基地，统一训练设备",
+    "教练 + 数据分析师双线支持",
+    "青训梯队，每季度公开选拔",
+    "多平台参赛：ACC / iRacing / GT"
+  ],
+  "carsSectionTitle": "三套战车，覆盖三大项目组",
+  "carsSectionDesc": "统一的黑金涂装语言，不同的赛道性格。以下图片为占位素材，后续可替换为车队实际涂装渲染图。",
+  "cars": [
+    {
+      "title": "GT3 赛车",
+      "desc": "征战 ACC 与 iRacing GT3 组别，冲刺赛与耐力赛的主力战车。",
+      "tags": ["GT3", "冲刺赛", "耐力接力"],
+      "image": "assets/images/vehicle-sedan.jpg"
+    },
+    {
+      "title": "方程式赛车",
+      "desc": "单座方程式联赛用车，强调精准调校与排位单圈能力。",
+      "tags": ["Formula", "单座", "排位赛"],
+      "image": "assets/images/vehicle-mpv.jpg"
+    },
+    {
+      "title": "耐力原型车",
+      "desc": "LMDh 组别原型车，出战 6 小时与 24 小时团队耐力赛。",
+      "tags": ["Endurance", "原型车", "24H"],
+      "image": "assets/images/vehicle-suv.jpg"
+    }
+  ],
+  "driversSectionTitle": "现役主力车手",
+  "driversSectionDesc": "四位风格不同的车手，覆盖冲刺、耐力与排位三种角色。车手头像位置可后续补充照片。",
+  "drivers": [
+    {
+      "num": "07",
+      "name": "疾风",
+      "en": "ARROW",
+      "role": "主力车手 · GT3 冲刺赛",
+      "stats": [
+        { "num": "4.9", "label": "iRating 评级" },
+        { "num": "32", "label": "生涯胜场" },
+        { "num": "180", "label": "参赛场次" }
+      ]
+    },
+    {
+      "num": "23",
+      "name": "夜航",
+      "en": "NOVA",
+      "role": "耐力赛 specialist · 雨战",
+      "stats": [
+        { "num": "4.7", "label": "iRating 评级" },
+        { "num": "21", "label": "生涯胜场" },
+        { "num": "240", "label": "参赛场次" }
+      ]
+    },
+    {
+      "num": "11",
+      "name": "白鸦",
+      "en": "KITE",
+      "role": "方程式 · 排位单圈",
+      "stats": [
+        { "num": "4.8", "label": "iRating 评级" },
+        { "num": "18", "label": "生涯胜场" },
+        { "num": "126", "label": "参赛场次" }
+      ]
+    },
+    {
+      "num": "88",
+      "name": "赤瞳",
+      "en": "MAKO",
+      "role": "青年队 · 冲刺赛",
+      "stats": [
+        { "num": "4.5", "label": "iRating 评级" },
+        { "num": "9", "label": "生涯胜场" },
+        { "num": "74", "label": "参赛场次" }
+      ]
+    }
+  ],
+  "resultsSectionTitle": "近年主要战绩",
+  "resultsSectionDesc": "成绩会持续更新，也欢迎在合作洽谈中索取完整赛事报告。",
+  "results": [
+    { "year": "2026", "event": "GT3 春季联赛 · 车队总冠军", "place": "P1" },
+    { "year": "2025", "event": "24H 耐力赛 · LMDh 组别", "place": "P2" },
+    { "year": "2025", "event": "城市电竞杯 · 模拟赛车项目", "place": "车队冠军" },
+    { "year": "2024", "event": "新秀联赛 · 方程式组", "place": "P1" }
+  ],
+  "joinSectionTitle": "和极驰一起上场",
+  "joinSectionDesc": "无论你是想成为车手，还是希望与车队展开品牌合作，都可以从这里开始。",
+  "joinCards": [
+    { "title": "车手招募", "desc": "每季度开放试训名额，考核单圈速度、稳定性与团队沟通。" },
+    { "title": "赞助合作", "desc": "赛事露出、直播与短视频内容、车队联名涂装等多元合作形式。" },
+    { "title": "模拟器训练营", "desc": "面向新手的入门课程，从基础走线到遥测分析，小班教学。" },
+    { "title": "内容共创", "desc": "与主播、剪辑师和赛事解说合作，共同制作模拟赛车内容。" }
+  ],
+  "gallerySectionTitle": "比赛与训练日常",
+  "gallerySectionDesc": "图片列表在 content.json 中维护（可通过 Pages CMS 界面上传与排序），当前为占位素材。",
+  "gallery": [
+    { "src": "assets/images/gallery-team.jpg", "caption": "车队成员合影（占位）" },
+    { "src": "assets/images/gallery-convoy.jpg", "caption": "车队出征（占位）" },
+    { "src": "assets/images/vehicle-sedan.jpg", "caption": "GT3 涂装（占位）" },
+    { "src": "assets/images/vehicle-mpv.jpg", "caption": "方程式涂装（占位）" },
+    { "src": "assets/images/vehicle-suv.jpg", "caption": "耐力原型车（占位）" },
+    { "src": "assets/images/hero.jpg", "caption": "夜赛氛围（占位）" }
+  ],
+  "contactTitle": "加入车队或洽谈合作",
+  "contactDesc": "填写右侧表单，车队经理会在 48 小时内回复。试训申请请附上常用平台与最快圈成绩。",
+  "contactPhone": "400-888-6666",
+  "contactWechat": "velocity-esports",
+  "contactEmail": "team@velocity-esports.gg",
+  "contactAddress": "上海市杨浦区电竞产业园 B3 栋",
+  "contactHours": "每日 19:00 – 24:00",
+  "footerText": "极驰电竞 VELOCITY ESPORTS · 虚拟赛车战队",
+  "footerCopyright": "© 2026 极驰电竞 · 保留所有权利"
+}

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="极驰电竞 VELOCITY ESPORTS —— 虚拟赛车战队。征战 ACC、iRacing、Gran Turismo 等模拟赛车赛事，专业模拟器训练、数据分析与青训体系。">
+  <meta name="theme-color" content="#0a0c10">
+  <title>极驰电竞 VELOCITY ESPORTS | 虚拟赛车战队</title>
+  <link rel="stylesheet" href="assets/css/style.css?v=4">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="container nav-wrap">
+    <a class="brand" href="#home" aria-label="返回首页">
+      <span class="brand-mark">V</span>
+      <span class="brand-text">
+        <strong data-content="brand">极驰电竞</strong>
+        <em data-content="brandEn">VELOCITY ESPORTS</em>
+      </span>
+    </a>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#home" class="active">首页</a>
+      <a href="#about">车队介绍</a>
+      <a href="#cars">赛车涂装</a>
+      <a href="#drivers">车手阵容</a>
+      <a href="#results">赛事荣誉</a>
+      <a href="#gallery">图集</a>
+      <a href="#contact">联系</a>
+      <a href="#contact" class="btn btn-gold btn-sm nav-cta">加入车队</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- ===================== 首页首屏 ===================== -->
+  <section class="hero" id="home">
+    <!-- 首屏大图：改 content.json 里的 heroImage，建议 16:9 -->
+    <div class="hero-bg"><img src="assets/images/hero.jpg" alt="车队夜赛氛围图" fetchpriority="high" data-img="heroImage"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="kicker" data-content="heroKicker">虚拟赛车 · 竞速电竞</p>
+      <h1 data-content="heroTitle">在虚拟赛道上，跑出真实的速度</h1>
+      <p class="lead" data-content="heroSubtitle">极驰电竞是一支专注模拟赛车的虚拟车队，征战 ACC、iRacing 与 Gran Turismo 等赛事平台。专业模拟器基地、系统化数据分析、稳定的团队配合，让每一次发车都有备而来。</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#contact" data-content="heroBtn1">申请试训</a>
+        <a class="btn btn-ghost" href="#gallery" data-content="heroBtn2">观看车队图集</a>
+      </div>
+      <div class="hero-stats" data-list="stats">
+        <div><b>2021</b><span>车队成立</span></div>
+        <div><b>12</b><span>现役车手</span></div>
+        <div><b>27</b><span>赛事冠军</span></div>
+        <div><b>50,000+</b><span>模拟里程 km</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 车队介绍 ===================== -->
+  <section class="section" id="about">
+    <div class="container about">
+      <div class="about-media reveal">
+        <!-- 车队介绍配图：改 content.json 里的 aboutImage，建议 4:3 -->
+        <img src="assets/images/gallery-team.jpg" alt="极驰电竞车队成员合影" loading="lazy" data-img="aboutImage">
+      </div>
+      <div class="about-body reveal">
+        <div class="section-head" style="margin-bottom:24px">
+          <p class="kicker">车队介绍</p>
+          <h2 data-content="aboutTitle">一支用数据和纪律说话的虚拟车队</h2>
+        </div>
+        <p class="about-text" data-content="aboutText">极驰电竞成立于 2021 年，由一群长期活跃在模拟赛车社区的车手与工程师组成。我们以科学训练代替盲目刷圈：遥测复盘、轮胎与燃油策略、团队接力配合，都是日常训练的一部分。目前车队下设 GT3、方程式与耐力三个项目组，并建立了完整的青训晋升通道。</p>
+        <div class="about-features" data-list="aboutFeatures">
+          <div class="feature"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#e8cd7a" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span>自建模拟器基地，统一训练设备</span></div>
+          <div class="feature"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#e8cd7a" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span>教练 + 数据分析师双线支持</span></div>
+          <div class="feature"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#e8cd7a" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span>青训梯队，每季度公开选拔</span></div>
+          <div class="feature"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#e8cd7a" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span>多平台参赛：ACC / iRacing / GT</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 赛车与涂装 ===================== -->
+  <section class="section" id="cars">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">赛车与涂装</p>
+        <h2 data-content="carsSectionTitle">三套战车，覆盖三大项目组</h2>
+        <p data-content="carsSectionDesc">统一的黑金涂装语言，不同的赛道性格。以下图片为占位素材，后续可替换为车队实际涂装渲染图。</p>
+      </div>
+      <div class="vehicle-grid" data-list="cars">
+        <article class="vehicle-card reveal">
+          <div class="vehicle-media"><img src="assets/images/vehicle-sedan.jpg" alt="GT3 组别赛车涂装占位" loading="lazy"></div>
+          <div class="vehicle-body">
+            <h3>GT3 赛车</h3>
+            <p class="vehicle-desc">征战 ACC 与 iRacing GT3 组别，冲刺赛与耐力赛的主力战车。</p>
+            <div class="chips"><span>GT3</span><span>冲刺赛</span><span>耐力接力</span></div>
+          </div>
+        </article>
+        <article class="vehicle-card reveal">
+          <div class="vehicle-media"><img src="assets/images/vehicle-mpv.jpg" alt="方程式赛车涂装占位" loading="lazy"></div>
+          <div class="vehicle-body">
+            <h3>方程式赛车</h3>
+            <p class="vehicle-desc">单座方程式联赛用车，强调精准调校与排位单圈能力。</p>
+            <div class="chips"><span>Formula</span><span>单座</span><span>排位赛</span></div>
+          </div>
+        </article>
+        <article class="vehicle-card reveal">
+          <div class="vehicle-media"><img src="assets/images/vehicle-suv.jpg" alt="耐力原型车涂装占位" loading="lazy"></div>
+          <div class="vehicle-body">
+            <h3>耐力原型车</h3>
+            <p class="vehicle-desc">LMDh 组别原型车，出战 6 小时与 24 小时团队耐力赛。</p>
+            <div class="chips"><span>Endurance</span><span>原型车</span><span>24H</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 车手阵容 ===================== -->
+  <section class="section" id="drivers">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">车手阵容</p>
+        <h2 data-content="driversSectionTitle">现役主力车手</h2>
+        <p data-content="driversSectionDesc">四位风格不同的车手，覆盖冲刺、耐力与排位三种角色。车手头像位置可后续补充照片。</p>
+      </div>
+      <div class="driver-grid" data-list="drivers">
+        <article class="driver-card reveal">
+          <div class="driver-num">07</div>
+          <h3 class="driver-name">疾风 <span>ARROW</span></h3>
+          <p class="driver-role">主力车手 · GT3 冲刺赛</p>
+          <div class="driver-stats">
+            <div><b>4.9</b><span>iRating 评级</span></div>
+            <div><b>32</b><span>生涯胜场</span></div>
+            <div><b>180</b><span>参赛场次</span></div>
+          </div>
+        </article>
+        <article class="driver-card reveal">
+          <div class="driver-num">23</div>
+          <h3 class="driver-name">夜航 <span>NOVA</span></h3>
+          <p class="driver-role">耐力赛 specialist · 雨战</p>
+          <div class="driver-stats">
+            <div><b>4.7</b><span>iRating 评级</span></div>
+            <div><b>21</b><span>生涯胜场</span></div>
+            <div><b>240</b><span>参赛场次</span></div>
+          </div>
+        </article>
+        <article class="driver-card reveal">
+          <div class="driver-num">11</div>
+          <h3 class="driver-name">白鸦 <span>KITE</span></h3>
+          <p class="driver-role">方程式 · 排位单圈</p>
+          <div class="driver-stats">
+            <div><b>4.8</b><span>iRating 评级</span></div>
+            <div><b>18</b><span>生涯胜场</span></div>
+            <div><b>126</b><span>参赛场次</span></div>
+          </div>
+        </article>
+        <article class="driver-card reveal">
+          <div class="driver-num">88</div>
+          <h3 class="driver-name">赤瞳 <span>MAKO</span></h3>
+          <p class="driver-role">青年队 · 冲刺赛</p>
+          <div class="driver-stats">
+            <div><b>4.5</b><span>iRating 评级</span></div>
+            <div><b>9</b><span>生涯胜场</span></div>
+            <div><b>74</b><span>参赛场次</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 赛事荣誉 ===================== -->
+  <section class="section" id="results">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">赛事荣誉</p>
+        <h2 data-content="resultsSectionTitle">近年主要战绩</h2>
+        <p data-content="resultsSectionDesc">成绩会持续更新，也欢迎在合作洽谈中索取完整赛事报告。</p>
+      </div>
+      <div class="results-list reveal" data-list="results">
+        <div class="result-row"><span class="result-year">2026</span><span class="result-event">GT3 春季联赛 · 车队总冠军</span><span class="result-place">P1</span></div>
+        <div class="result-row"><span class="result-year">2025</span><span class="result-event">24H 耐力赛 · LMDh 组别</span><span class="result-place">P2</span></div>
+        <div class="result-row"><span class="result-year">2025</span><span class="result-event">城市电竞杯 · 模拟赛车项目</span><span class="result-place">车队冠军</span></div>
+        <div class="result-row"><span class="result-year">2024</span><span class="result-event">新秀联赛 · 方程式组</span><span class="result-place">P1</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 合作与招募 ===================== -->
+  <section class="section" id="join">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">合作与招募</p>
+        <h2 data-content="joinSectionTitle">和极驰一起上场</h2>
+        <p data-content="joinSectionDesc">无论你是想成为车手，还是希望与车队展开品牌合作，都可以从这里开始。</p>
+      </div>
+      <div class="service-grid" data-list="joinCards">
+        <article class="service-card reveal">
+          <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#e8cd7a" stroke-width="1.7"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9"/><path d="M16 3.1a4 4 0 0 1 0 7.8"/></svg></div>
+          <h3>车手招募</h3>
+          <p>每季度开放试训名额，考核单圈速度、稳定性与团队沟通。</p>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#e8cd7a" stroke-width="1.7"><path d="M12 2 15 8.5 22 9.5 17 14.5 18.2 21.5 12 18.2 5.8 21.5 7 14.5 2 9.5 9 8.5Z"/></svg></div>
+          <h3>赞助合作</h3>
+          <p>赛事露出、直播与短视频内容、车队联名涂装等多元合作形式。</p>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#e8cd7a" stroke-width="1.7"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div>
+          <h3>模拟器训练营</h3>
+          <p>面向新手的入门课程，从基础走线到遥测分析，小班教学。</p>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#e8cd7a" stroke-width="1.7"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
+          <h3>内容共创</h3>
+          <p>与主播、剪辑师和赛事解说合作，共同制作模拟赛车内容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 图集 ===================== -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">车队图集</p>
+        <h2 data-content="gallerySectionTitle">比赛与训练日常</h2>
+        <p data-content="gallerySectionDesc">图片列表在 content.json 中维护（可通过 Pages CMS 界面上传与排序），当前为占位素材。</p>
+      </div>
+      <div class="gallery-grid" id="galleryGrid" data-list="gallery" aria-live="polite"></div>
+      <noscript><p class="mini">请开启 JavaScript 以查看图集。</p></noscript>
+    </div>
+  </section>
+
+  <!-- ===================== 联系 / 加入 ===================== -->
+  <section class="section" id="contact">
+    <div class="container contact-grid">
+      <div class="reveal">
+        <div class="section-head" style="margin-bottom:18px">
+          <p class="kicker">联系我们</p>
+          <h2 data-content="contactTitle">加入车队或洽谈合作</h2>
+        </div>
+        <p class="muted" data-content="contactDesc">填写右侧表单，车队经理会在 48 小时内回复。试训申请请附上常用平台与最快圈成绩。</p>
+        <div class="contact-list">
+          <div class="contact-item">
+            <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e8cd7a" stroke-width="1.7"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></span>
+            <div><small>合作热线</small><strong data-content="contactPhone">400-888-6666</strong></div>
+          </div>
+          <div class="contact-item">
+            <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e8cd7a" stroke-width="1.7"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.9 8.9 0 0 1-4-.9L3 21l1.9-4.8a8.4 8.4 0 0 1-.9-3.9 8.4 8.4 0 0 1 8.5-8.4A8.4 8.4 0 0 1 21 11.5Z"/></svg></span>
+            <div><small>官方微信</small><strong data-content="contactWechat">velocity-esports</strong></div>
+          </div>
+          <div class="contact-item">
+            <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e8cd7a" stroke-width="1.7"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+            <div><small>合作邮箱</small><strong data-content="contactEmail">team@velocity-esports.gg</strong></div>
+          </div>
+          <div class="contact-item">
+            <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e8cd7a" stroke-width="1.7"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div><small>训练基地</small><strong data-content="contactAddress">上海市杨浦区电竞产业园 B3 栋</strong></div>
+          </div>
+          <div class="contact-item">
+            <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e8cd7a" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <div><small>训练时间</small><strong data-content="contactHours">每日 19:00 – 24:00</strong></div>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form reveal" id="contactForm" action="https://formspree.io/f/你的表单ID" method="POST">
+        <div class="field">
+          <label for="ctName">你的称呼</label>
+          <input id="ctName" name="name" type="text" placeholder="游戏 ID 或称呼" maxlength="40" required>
+        </div>
+        <div class="field">
+          <label for="ctPhone">联系方式</label>
+          <input id="ctPhone" name="phone" type="text" placeholder="手机号 / 微信号 / QQ" maxlength="40" required>
+        </div>
+        <div class="field">
+          <label for="ctService">意向类型</label>
+          <select id="ctService" name="service">
+            <option>车手试训</option>
+            <option>赞助合作</option>
+            <option>媒体与内容合作</option>
+            <option>训练营咨询</option>
+            <option>其他</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="ctMessage">补充说明</label>
+          <textarea id="ctMessage" name="message" placeholder="常用平台（ACC / iRacing / GT）、最快圈成绩、合作想法等" maxlength="500"></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold" style="width:100%">提交申请</button>
+        <p class="form-note">提交即表示同意车队通过你留下的联系方式与你沟通。信息仅用于本次招募或合作。</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-wrap">
+      <a class="brand" href="#home">
+        <span class="brand-mark">V</span>
+        <span class="brand-text"><strong data-content="brand">极驰电竞</strong><em data-content="brandEn">VELOCITY ESPORTS</em></span>
+      </a>
+      <nav class="footer-links" aria-label="页脚导航">
+        <a href="#about">车队介绍</a>
+        <a href="#cars">赛车涂装</a>
+        <a href="#drivers">车手阵容</a>
+        <a href="#results">赛事荣誉</a>
+        <a href="#gallery">图集</a>
+        <a href="#contact">联系我们</a>
+      </nav>
+    </div>
+    <div class="copyright">
+      <span data-content="footerText">极驰电竞 VELOCITY ESPORTS · 虚拟赛车战队</span>
+      <span data-content="footerCopyright">© 2026 极驰电竞 · 保留所有权利</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== 图片灯箱 ===================== -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="图片预览">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="关闭">×</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="上一张">‹</button>
+  <img id="lbImg" alt="">
+  <p class="lb-caption" id="lbCaption"></p>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="下一张">›</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/site.js?v=4" defer></script>
+</body>
+</html>
