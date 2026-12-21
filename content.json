@@ -1,9 +1,9 @@
 {
-  "brand": "极驰电竞",
-  "brandEn": "VELOCITY ESPORTS",
+  "brand": "THDK车队",
+  "brandEn": "THDK RACING",
   "heroKicker": "虚拟赛车 · 竞速电竞",
   "heroTitle": "在虚拟赛道上，跑出真实的速度",
-  "heroSubtitle": "极驰电竞是一支专注模拟赛车的虚拟车队，征战 ACC、iRacing 与 Gran Turismo 等赛事平台。专业模拟器基地、系统化数据分析、稳定的团队配合，让每一次发车都有备而来。",
+  "heroSubtitle": "THDK车队是一支专注模拟赛车的虚拟车队，征战 ACC、iRacing 与 Gran Turismo 等赛事平台。专业模拟器基地、系统化数据分析、稳定的团队配合，让每一次发车都有备而来。",
   "heroBtn1": "申请试训",
   "heroBtn2": "观看车队图集",
   "heroImage": "assets/images/hero.jpg",
@@ -14,7 +14,7 @@
     { "num": "50,000+", "label": "模拟里程 km" }
   ],
   "aboutTitle": "一支用数据和纪律说话的虚拟车队",
-  "aboutText": "极驰电竞成立于 2021 年，由一群长期活跃在模拟赛车社区的车手与工程师组成。我们以科学训练代替盲目刷圈：遥测复盘、轮胎与燃油策略、团队接力配合，都是日常训练的一部分。目前车队下设 GT3、方程式与耐力三个项目组，并建立了完整的青训晋升通道。",
+  "aboutText": "THDK车队成立于 2021 年，由一群长期活跃在模拟赛车社区的车手与工程师组成。我们以科学训练代替盲目刷圈：遥测复盘、轮胎与燃油策略、团队接力配合，都是日常训练的一部分。目前车队下设 GT3、方程式与耐力三个项目组，并建立了完整的青训晋升通道。",
   "aboutImage": "assets/images/gallery-team.jpg",
   "aboutFeatures": [
     "自建模拟器基地，统一训练设备",
@@ -100,7 +100,7 @@
     { "year": "2025", "event": "城市电竞杯 · 模拟赛车项目", "place": "车队冠军" },
     { "year": "2024", "event": "新秀联赛 · 方程式组", "place": "P1" }
   ],
-  "joinSectionTitle": "和极驰一起上场",
+  "joinSectionTitle": "和THDK一起上场",
   "joinSectionDesc": "无论你是想成为车手，还是希望与车队展开品牌合作，都可以从这里开始。",
   "joinCards": [
     { "title": "车手招募", "desc": "每季度开放试训名额，考核单圈速度、稳定性与团队沟通。" },
@@ -125,6 +125,6 @@
   "contactEmail": "team@velocity-esports.gg",
   "contactAddress": "上海市杨浦区电竞产业园 B3 栋",
   "contactHours": "每日 19:00 – 24:00",
-  "footerText": "极驰电竞 VELOCITY ESPORTS · 虚拟赛车战队",
-  "footerCopyright": "© 2026 极驰电竞 · 保留所有权利"
+  "footerText": "THDK车队 THDK RACING · 虚拟赛车战队",
+  "footerCopyright": "© 2026 THDK车队 · 保留所有权利"
 }
